@@ -71,7 +71,7 @@ export const BLOCKS: Block[] = [
   { text: "18.9.2026: Jen na pár dní do 10.10.2026 jsem z legrace na hotový sokl postavil svojí pískovcovou sochu „ET přišel ke kapličce na Jindřišský a hledal tu anténu do nebe“ z hořického pískovce vyhotovenou na letošním sochařském sympoziu skupiny Spolu v Zubrnicích" },
   { photos: [11, 12] },
   { photos: [13] },
-  { text: "Následovala velká událost dne 10.10.2026 za účasti Milana Machove a jeho synů Petra Františka a Honzy, mé tedy Jaroslava Hurába a Romana Melky s jeho čtyřkolkou, co měla naviják a hodně nám pomohla…" },
+  { text: "Následovala velká událost dne 10.10.2026 za účasti Milana Machovce a jeho synů Petra Františka a Honzy, mé tedy Jaroslava Hurába a Romana Melky s jeho čtyřkolkou, co měla naviják a hodně nám pomohla…" },
   { text: "Nejdříve jsme postavili trojnožku" },
   { photos: [14] },
   { text: "Pak jsme naložili sochu uloženou pod střechou" },
