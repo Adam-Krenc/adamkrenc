@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { BLOCKS, PHOTO_SIZES, type Block } from "./content";
 
-const TITLE = "Socha Marie Jindřišská";
+const TITLE = "Socha sv. Panny Marie Jindřišské";
 const DESCRIPTION = "Jak vznikala a byla vztyčena socha u kapličky na Jindřišské.";
 const URL = "https://www.adamkrenc.cz/socha";
 
