@@ -47,9 +47,11 @@ export const PHOTO_SIZES: Record<number, [number, number]> = {
   37: [1200, 1600],
   38: [1200, 1600],
   39: [900, 1600],
+  40: [887, 1600],
 };
 
 export const BLOCKS: Block[] = [
+  { photos: [40] },
   { photos: [1] },
   { text: "Dne 12.4.2026" },
   { photos: [2] },
