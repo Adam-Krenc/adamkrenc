@@ -67,7 +67,6 @@ export const BLOCKS: Block[] = [
   { photos: [8] },
   { date: "Dne 12.8.2026" },
   { photos: [9] },
-  { photos: [4] },
   { date: "Dne 21.8.2026" },
   { photos: [10] },
   { text: "18.9.2026: Jen na pár dní do 10.10.2026 jsem z legrace na hotový sokl postavil svojí pískovcovou sochu „ET přišel ke kapličce na Jindřišský a hledal tu anténu do nebe“ z hořického pískovce vyhotovenou na letošním sochařském sympoziu skupiny Spolu v Zubrnicích" },
