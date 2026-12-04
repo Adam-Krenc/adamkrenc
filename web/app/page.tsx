@@ -30,22 +30,21 @@ export default function HomePage() {
               <div className="hero-copy">
                 <span className="hero-status" data-reveal>
                   <span className="live" />
-                  Algoritmický trading · Tech · Česko
+                  AI automatizace · Integrace · Ústecký kraj
                 </span>
                 <h1 data-reveal>
-                  Snažím se pochopit svět.
-                  <span className="soft">Zatím se mi to moc nedaří.</span>
+                  Stavím AI automatizace.
+                  <span className="soft">Aby lidem ubyla rutina.</span>
                 </h1>
                 <p className="hero-sub" data-reveal>
-                  Nejvíc času teď trávím algoritmickým tradingem. Vedle toho stavím produkty{" "}
+                  Baví mě vzít konkrétní problém, navrhnout řešení a vyzkoušet ho v praxi. Stavím ve{" "}
                   <a href="https://smartapky.cz" target="_blank" rel="noopener">
                     Smartapky.cz
-                  </a>{" "}
-                  a{" "}
+                  </a>.{" "}
                   <a href="https://najdinajemnika.cz" target="_blank" rel="noopener">
                     Najdinájemníka.cz
                   </a>{" "}
-                  a každý den zjišťuju, kolik toho ještě nevím.
+                  vznikl z mé zkušenosti v realitách.
                 </p>
                 <div className="hero-cta" data-reveal>
                   <a href="#contact" className="btn btn-accent">
@@ -72,15 +71,15 @@ export default function HomePage() {
 
             <div className="hero-meta" data-reveal>
               <div className="item">
-                <span className="k">Teď</span>
-                <span className="v">Algoritmický trading</span>
+                <span className="k">Zaměření</span>
+                <span className="v">AI automatizace</span>
               </div>
               <div className="item">
-                <span className="k">Trading</span>
-                <span className="v">od patnácti</span>
+                <span className="k">Co mě baví</span>
+                <span className="v">Agenti a integrace</span>
               </div>
               <div className="item">
-                <span className="k">Vedle toho</span>
+                <span className="k">Stavím ve</span>
                 <span className="v">Smartapky.cz</span>
               </div>
               <div className="item">
@@ -102,35 +101,20 @@ export default function HomePage() {
               <div className="story">
                 <div className="section-head" style={{ marginBottom: 32 }} data-reveal>
                   <span className="eyebrow">01 — O mně</span>
-                  <h2>Začalo to u grafů. Nakonec jsem se k nim vrátil.</h2>
+                  <h2>Nejvíc se učím tím, že něco postavím.</h2>
                 </div>
                 <p className="lead" data-reveal>
-                  Bylo mi patnáct. V komunitě{" "}
-                  <a href="https://www.goldenpocket.cz/" target="_blank" rel="noopener">
-                    Golden Pocket
-                  </a>{" "}
-                  jsem si koupil členství, a protože jsem u toho nedokázal sedět potichu, časem
-                  ze mě byl člen týmu. S kolegou jsme hlídali crypto trh, sám jsem se bokem učil
-                  forex a nakonec si v GP rozjel a vedl vlastní forex sekci i s livestreamy.
-                  Hlavně mi to ukázalo, jak rád se učím <strong>děláním</strong>.
+                  Ve <strong>Smartapkách</strong> navrhuju a testuju automatizace pro firmy.
+                  Nejvíc mě baví najít, co lidem zbytečně bere čas, a postavit řešení,
+                  které zapadne do nástrojů, jež už používají.
                 </p>
                 <p data-reveal>
-                  Pak přišla realita, doslova. Chvíli jsem dělal realitního makléře a paralelně
-                  s tím rozjížděl <strong>Smartapky.cz</strong>. Ze zkušenosti z realit nakonec
-                  vzešel i druhý projekt, <strong>Najdinájemníka.cz</strong>. Oba běží dál.
+                  Chvíli jsem pracoval jako realitní makléř. Z té zkušenosti vznikl projekt
+                  <strong> NajdiNájemníka.cz</strong>, na kterém pracuju s Vaškem.
                 </p>
                 <p data-reveal>
-                  Nejvíc času ale dnes dávám <strong>algoritmickému tradingu</strong>. S malým
-                  týmem pracujeme na trading projektu, na kterém mám na starosti konkrétní úkoly
-                  a postupně se snažím rozumět technické stránce celého systému čím dál líp.
-                  Máme podepsané NDA, takže konkrétní detaily tady nenajdeš. Jsem tak zase
-                  u trhů, jen z mnohem techničtější strany.
-                </p>
-                <p data-reveal>
-                  Nejvíc mě baví pracovat s lidmi, kteří jsou v něčem výrazně lepší než já, ať
-                  už jsou to kluci kolem Smartapek (Václav Michal a Michal Kříž) nebo parťáci
-                  v trading týmu. Každý den u toho narážím na to, kolik toho ještě nevím. Beru
-                  to jako dobrou zprávu, znamená to, že je pořád kam jít.
+                  Nejradši pracuju s lidmi, od kterých se můžu učit. Vedle technologií
+                  se věnuju taky algoritmickému tradingu.
                 </p>
               </div>
 
@@ -162,30 +146,38 @@ export default function HomePage() {
           <div className="wrap">
             <div className="section-head" data-reveal>
               <span className="eyebrow">02 — Na čem pracuju</span>
-              <h2>Tři věci, kterým teď dávám čas.</h2>
+              <h2>Co jsem postavil a na čem pracuju.</h2>
               <p>
-                Nejvíc ho jde do algoritmického tradingu. Vedle toho běží dva produkty, které
-                jsou venku a používají se.
+                Konkrétní řešení a produkty, na kterých pracuju s lidmi kolem Smartapek.
               </p>
             </div>
 
             <div className="projects-grid">
-              <div className="project-card feature" data-reveal>
+              <a
+                className="project-card feature"
+                href="https://www.linkedin.com/feed/update/urn:li:activity:7534285332016537601/"
+                target="_blank"
+                rel="noopener"
+                data-reveal
+              >
                 <div className="project-top">
                   <span className="status-chip">
                     <span className="live" />
-                    Hlavní focus
+                    Případ z praxe
                   </span>
                   <span className="project-num">/01</span>
                 </div>
                 <div className="project-body">
-                  <h3>Algoritmický trading</h3>
+                  <h3>4fin: personalizované e-maily</h3>
                   <p className="desc">
-                    S malým týmem pracuju na algoritmickém trading projektu. Kvůli NDA o něm víc
-                    neprozradím.
+                    Pro finanční poradce jsem připravil postup v jejich Google Workspace. Z kontaktů v Sheets vznikly pomocí Gemini a Apps Scriptu koncepty v Gmailu, které poradci mohli před odesláním zkontrolovat.
                   </p>
+                  <span className="project-link">
+                    O školení
+                    <ArrowUpRight />
+                  </span>
                 </div>
-              </div>
+              </a>
 
               <a
                 className="project-card"
@@ -280,7 +272,7 @@ export default function HomePage() {
               <div className="thesis" data-reveal>
                 <span className="n">05</span>
                 <p>
-                  Počítám v letech, ne v týdnech. U trhů i u produktů se to jinak ani nedá.
+                  Počítám v letech, ne v týdnech. U věcí, na kterých mi záleží, se to jinak ani nedá.
                 </p>
               </div>
             </div>
@@ -288,7 +280,7 @@ export default function HomePage() {
             <div className="tech-block" data-reveal>
               <div className="tech-label">Čím stavím produkty</div>
               <div className="tech-row">
-                {["Next.js", "React", "Node", "AI / LLM", "Supabase", "Vercel", "Voice AI"].map(
+                {["Google Workspace", "Apps Script", "Gemini", "Claude", "ChatGPT", "MCP", "Vercel"].map(
                   (t) => (
                     <span className="tech-chip" key={t}>
                       <span className="d" />
@@ -377,7 +369,7 @@ export default function HomePage() {
                 <span className="eyebrow">05 — Kontakt</span>
                 <h2 style={{ marginTop: 18 }}>Ozvi se mi.</h2>
                 <p>
-                  Chceš probrat trading, technologie, nový projekt, nebo jen vyrazit na
+                  Chceš probrat AI automatizaci, nový projekt, nebo jen vyrazit na
                   kolo/kávu? Ozvi se mi.
                 </p>
 

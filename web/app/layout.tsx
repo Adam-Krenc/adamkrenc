@@ -25,9 +25,9 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Adam Krenc | Algoritmický trading a technologie",
+  title: "Adam Krenc | AI automatizace a integrace",
   description:
-    "Adam Krenc. Tradingu se věnuju od patnácti, začínal jsem v komunitě Golden Pocket. Dnes trávím nejvíc času algoritmickým tradingem a vedle toho stavím produkty Smartapky.cz a Najdinájemníka.cz.",
+    "Adam Krenc ze Smartapky.cz. Navrhuju a testuju AI automatizace, integrace a praktické nástroje pro firmy.",
   metadataBase: new URL("https://www.adamkrenc.cz"),
   alternates: {
     canonical: "https://www.adamkrenc.cz",
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     url: "https://www.adamkrenc.cz",
     siteName: "Adam Krenc",
-    title: "Adam Krenc | Algoritmický trading a technologie",
+    title: "Adam Krenc | AI automatizace a integrace",
     description:
-      "Nejvíc času teď trávím algoritmickým tradingem. Vedle toho stavím produkty a každý den zjišťuju, kolik toho ještě nevím.",
+      "Stavím AI automatizace a integrace, které lidem ušetří rutinní práci.",
     images: [
       {
         url: "/images/adam-founder.jpg",
@@ -53,9 +53,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adam Krenc | Algoritmický trading a technologie",
+    title: "Adam Krenc | AI automatizace a integrace",
     description:
-      "Nejvíc času teď trávím algoritmickým tradingem. Vedle toho stavím produkty a každý den zjišťuju, kolik toho ještě nevím.",
+      "Stavím AI automatizace a integrace, které lidem ušetří rutinní práci.",
     images: ["/images/adam-founder.jpg"],
   },
   robots: {

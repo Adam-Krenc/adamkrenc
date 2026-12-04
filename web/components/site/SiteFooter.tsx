@@ -10,7 +10,7 @@ export default function SiteFooter() {
               Adam Krenc
             </span>
             <p className="claim">
-              Trading, technologie a pořád dost věcí k pochopení.
+              AI automatizace, technologie a pořád dost věcí k pochopení.
             </p>
           </div>
           <div className="footer-links">
@@ -32,7 +32,7 @@ export default function SiteFooter() {
           </div>
         </div>
         <div className="footer-bottom">
-          <span>© {year} Adam Krenc. Vše vlastními silami.</span>
+          <span>© {year} Adam Krenc.</span>
           <a href="/zasady-ochrany-osobnich-udaju.pdf" target="_blank" rel="noopener">
             Zásady ochrany osobních údajů
           </a>
