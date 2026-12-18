@@ -48,6 +48,16 @@ export const PHOTO_SIZES: Record<number, [number, number]> = {
   38: [1200, 1600],
   39: [900, 1600],
   40: [887, 1600],
+  41: [1280, 1600],
+  42: [1229, 1423],
+  43: [1200, 1600],
+  44: [1142, 1600],
+  45: [1335, 774],
+  46: [1101, 1600],
+  47: [900, 1600],
+  48: [900, 1600],
+  49: [900, 1600],
+  50: [917, 1477],
 };
 
 export const BLOCKS: Block[] = [
@@ -58,6 +68,12 @@ export const BLOCKS: Block[] = [
   { text: "Dne 12.4.2026" },
   { photos: [3] },
   { photos: [4] },
+  { date: "Dne 17.6.2026" },
+  { photos: [41, 42] },
+  { photos: [43, 44] },
+  { date: "Dne 11.7.2026, Slavnosti léta" },
+  { photos: [45] },
+  { photos: [46] },
   { date: "Dne 12.7.2026" },
   { photos: [5] },
   { photos: [6] },
@@ -141,4 +157,8 @@ export const BLOCKS: Block[] = [
   { photos: [36, 37] },
   { text: "Sochu jsme tenkrát naložili do vozidla a vyložili na Jindřišské pod střechu. Na soše se musely ještě osekat lemy z přeteklého betonu a dobetonovat nějaké ulomené části a zahladit vzduchové bubliny v betonu. Po čase socha zbělela vyschnutím." },
   { photos: [39, 38] },
+  { date: "Dne 15.12.2026" },
+  { text: "Takhle jsem rozveselil keramikou podstavec sochy u nás na Jindřišské. Keramické 3D desky vyrobil Jaroslav Huráb v dílně ZUŠ v Mostě se sídlem u nádraží a knihovny." },
+  { photos: [47, 48] },
+  { photos: [49, 50] },
 ];
